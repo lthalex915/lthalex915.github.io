@@ -3,75 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kian Lam — Builds things on the internet</title>
-  <meta name="description" content="Kian Lam. City University of Hong Kong. Computer and Data Engineering." />
+  <title>Kian Lam</title>
+  <meta name="description" content="Kian Lam — CityU Computer and Data Engineering. Builds things on the internet." />
+  <meta name="theme-color" content="#d6ee32" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
+  <div class="site-grain" aria-hidden="true"></div>
   <header class="top">
-    <nav class="nav">
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav">
       <a href="#home" class="is-active">Home</a>
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#writings">Writings</a>
       <a href="#contact">Contact</a>
     </nav>
-    <p class="where">Based somewhere<br />on earth <span class="globe" aria-hidden="true">◎</span></p>
+    <p class="where">Based somewhere<br />on earth</p>
   </header>
+
   <main id="home">
     <section class="hero">
-      <div class="hero-copy">
-        <h1 class="name"><span>Kian</span><span>Lam</span></h1>
+      <div>
+        <h1 class="site-name"><span>Kian</span><span>Lam</span></h1>
         <h2 class="tag">Builds things<br />on the internet.</h2>
         <p class="lede">CityU student in Computer and Data Engineering. A curious mind creating digital experiences, exploring the space between design, code and ideas.</p>
-        <a class="work-link" href="#projects">View my work <span>→</span></a>
+        <a class="work-link" href="#projects">View my work →</a>
       </div>
       <div class="collage" aria-hidden="true">
-        <figure class="shot earth"><img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=800&q=80" alt="" /></figure>
-        <figure class="shot eye"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="" /></figure>
-        <figure class="shot mountain"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80" alt="" /></figure>
-        <figure class="shot column"><img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=700&q=80" alt="" /></figure>
+        <figure class="shot shot-earth"><img src="images/earth.jpg" alt="" /></figure>
+        <figure class="shot shot-eye"><img src="images/eye.jpg" alt="" /></figure>
+        <figure class="shot shot-mountain"><img src="images/mountain.jpg" alt="" /></figure>
+        <figure class="shot shot-column"><img src="images/column.jpg" alt="" /></figure>
         <p class="tape tape-a">Ideas<br />travel<br />further</p>
         <p class="tape tape-b">Good software<br />better questions</p>
-        <ul class="loop"><li>Design</li><li>Develop</li><li>Explore</li><li>Repeat</li></ul>
-        <span class="star">✦</span>
-        <p class="aside">Same<br />old<br />browser<br />a<br />brighter<br />you<br />?</p>
-        <span class="dot"></span>
+        <ul class="loop-words"><li>Design</li><li>Develop</li><li>Explore</li><li>Repeat</li></ul>
+        <span class="star-mark">✦</span>
+        <p class="aside-col">Same<br />old<br />browser<br />a<br />brighter<br />you<br />?</p>
+        <span class="halftone-dot"></span>
         <span class="barcode"></span>
       </div>
     </section>
-    <section class="featured" id="projects">
+
+    <section id="projects" class="pad">
       <div class="featured-head">
         <h2>Featured projects</h2>
         <a href="#archive">All projects →</a>
       </div>
       <div class="cards">
         <a class="card" href="https://github.com/lthalex915/roomish" target="_blank" rel="noreferrer">
-          <div class="thumb t1"><span class="num">01</span><span class="face">☺</span></div>
+          <div class="proj-thumb"><img src="images/proj-roomish.jpg" alt="" /><span class="proj-num">01</span></div>
           <div class="meta"><div><h3>Roomish</h3><p>A paper notebook of short lessons</p></div><span>→</span></div>
         </a>
         <a class="card" href="https://github.com/lthalex915/new-mo-colors" target="_blank" rel="noreferrer">
-          <div class="thumb t2"><span class="num">02</span></div>
+          <div class="proj-thumb"><img src="images/proj-colors.jpg" alt="" /><span class="proj-num">02</span></div>
           <div class="meta"><div><h3>New Mo Colors</h3><p>Paint the world any #RRGGBB</p></div><span>→</span></div>
         </a>
         <a class="card" href="https://github.com/lthalex915/petcare-cms" target="_blank" rel="noreferrer">
-          <div class="thumb t3"><span class="num">03</span></div>
+          <div class="proj-thumb"><img src="images/proj-signals.jpg" alt="" /><span class="proj-num">03</span></div>
           <div class="meta"><div><h3>PetCare CMS</h3><p>Clinical notes for living things</p></div><span>→</span></div>
         </a>
       </div>
     </section>
-    <section class="about" id="about">
+
+    <section id="about" class="pad">
       <h2>About</h2>
       <div class="about-grid">
         <p>I’m Kian Lam, studying Computer and Data Engineering at City University of Hong Kong. I like tools that feel like objects — a notebook, a painter, a clinic log — more than dashboards that only exist to look busy.</p>
         <p>Recent work lives on <a href="https://github.com/lthalex915">github.com/lthalex915</a>: local-first study software, a maintained Minecraft Fabric port, and full-stack experiments around care, weather, and small interfaces.</p>
       </div>
     </section>
-    <section class="archive" id="archive">
+
+    <section id="archive" class="pad">
       <h2>More on the shelf</h2>
       <ul class="list">
         <li><a href="https://github.com/lthalex915/weather-web">Weather Web <span>HTML weather surface</span></a></li>
@@ -80,22 +86,32 @@
         <li><a href="https://github.com/lthalex915/Career-Prep-AI">Career Prep AI <span>prep tooling</span></a></li>
       </ul>
     </section>
-    <section class="writings" id="writings">
+
+    <section id="writings" class="pad">
       <h2>Writings</h2>
       <p class="empty">Notes will land here. Until then: the commit messages are the diary.</p>
     </section>
   </main>
-  <footer id="contact">
+
+  <footer id="contact" class="torn-edge">
     <h2>Curiosity<br />builds better worlds.</h2>
-    <div class="foot-mid">
+    <div>
       <p>Open source projects, experimental ideas, and a collection of digital things by Kian Lam.</p>
-      <div class="social">
-        <a href="https://github.com/lthalex915" aria-label="GitHub">GH</a>
-        <a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a>
-        <a href="mailto:hello@example.com" aria-label="Email">@</a>
-      </div>
+      <p class="social"><a href="https://github.com/lthalex915">GitHub</a></p>
     </div>
-    <div class="seal"><span>Ideas</span><span>Code</span><span>Context</span></div>
+    <div class="seal">Ideas<br />Code<br />Context</div>
   </footer>
+  <script>
+    const btn = document.querySelector('.menu-btn');
+    const nav = document.getElementById('nav');
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
 </body>
 </html>
