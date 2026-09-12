@@ -166,7 +166,44 @@ html.dark .menu-btn, html.dark .theme-btn { border-color: rgb(214 238 50 / 0.35)
 .card { text-decoration: none; color: inherit; }
 .proj-thumb { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: #161412; }
 .proj-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; filter: contrast(1.06); }
-.proj-num { position: absolute; left: 0.6rem; bottom: 0.45rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; color: var(--color-accent); text-shadow: 0 1px 2px rgb(0 0 0 / 0.85); }
+.proj-num { position: absolute; left: 0.6rem; bottom: 0.45rem; z-index: 4; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; color: var(--color-accent); text-shadow: 0 1px 2px rgb(0 0 0 / 0.85); }
+.dada { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.cut {
+  position: absolute;
+  background: var(--color-paper);
+  color: #14110c;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 4.2vw, 2.85rem);
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  padding: 0.14em 0.28em 0.1em;
+  box-shadow: 0.14rem 0.16rem 0 rgb(0 0 0 / 0.32);
+}
+.cut::before {
+  content: attr(data-text);
+  position: absolute;
+  left: 3px; top: 2px;
+  color: #c42a22;
+  opacity: 0.42;
+  z-index: -1;
+  text-transform: uppercase;
+}
+.dada-roomish .cut-a { left: 6%; top: 16%; transform: rotate(-8deg); }
+.dada-roomish .cut-b { right: 7%; bottom: 20%; font-size: clamp(1.35rem, 3.4vw, 2.15rem); font-style: italic; letter-spacing: 0.08em; transform: rotate(11deg); }
+.dada-colors .cut-a { left: 7%; top: 10%; font-size: clamp(1.35rem, 3.2vw, 2rem); transform: rotate(6deg); }
+.dada-colors .cut-c { right: 9%; top: 28%; font-size: clamp(1.2rem, 3vw, 1.7rem); letter-spacing: 0.12em; transform: rotate(-14deg); }
+.dada-colors .cut-b { left: 12%; bottom: 16%; font-size: clamp(1.85rem, 4.6vw, 3.1rem); transform: rotate(-3deg); }
+.dada-pet .cut-a { left: 8%; top: 14%; transform: rotate(-6deg); }
+.dada-pet .cut-b { left: 22%; top: 40%; transform: rotate(7deg); }
+.dada-pet .cut-stamp {
+  right: 7%; bottom: 14%;
+  font-size: 0.78rem; letter-spacing: 0.22em; line-height: 1;
+  padding: 0.7em 0.55em; border: 2px solid #14110c; border-radius: 999px;
+  box-shadow: none; transform: rotate(14deg);
+}
+.dada-pet .cut-stamp::before { display: none; }
 .meta { display: flex; justify-content: space-between; align-items: end; gap: 0.75rem; padding-top: 0.6rem; }
 .meta h3 { font-size: 1.3rem; }
 .meta p { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 0.25rem; }
